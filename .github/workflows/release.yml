@@ -1,0 +1,37 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sürüm
+        id: v
+        run: |
+          V=$(grep -m1 -iE '^\s*\*\s*Version:' agfo-ui.php | awk '{print $NF}')
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "exists=1" >> "$GITHUB_OUTPUT"; else echo "exists=0" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: PHP sözdizimi
+        if: steps.v.outputs.exists == '0'
+        run: find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: ZIP
+        if: steps.v.outputs.exists == '0'
+        run: |
+          mkdir -p /tmp/pkg/agfo-ui
+          rsync -a --exclude '.git' --exclude '.github' ./ /tmp/pkg/agfo-ui/
+          (cd /tmp/pkg && zip -qr "agfo-ui-${{ steps.v.outputs.version }}.zip" agfo-ui)
+      - name: Yayınla
+        if: steps.v.outputs.exists == '0'
+        run: gh release create "v${{ steps.v.outputs.version }}" "/tmp/pkg/agfo-ui-${{ steps.v.outputs.version }}.zip" --title "AGFO UI ${{ steps.v.outputs.version }}" --notes "AGFO UI ${{ steps.v.outputs.version }}" --target "$GITHUB_SHA"
+        env:
+          GH_TOKEN: ${{ github.token }}
