@@ -1,0 +1,21 @@
+/* AGFO UI 1.10.0 — dark themes: WordPress admin basics (text, forms, tables, notices) on dark surfaces. */
+body.agfo-ui-v2.agfoui-theme-dark{color-scheme:dark;color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content,html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content .wrap{color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(h1,h2,h3,h4,h5,h6,legend,label,dt,strong,b,th,caption){color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(p,li,td,dd,small,.description,.howto){color:var(--agfoui-text2)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content a:not([class]),html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content td a{color:var(--agfoui-link)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(input[type=text],input[type=search],input[type=email],input[type=url],input[type=tel],input[type=number],input[type=password],input[type=date],input[type=datetime-local],input[type=month],input[type=time],select,textarea){background:var(--agfoui-subtle)!important;color:var(--agfoui-text)!important;border-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(input,textarea)::placeholder{color:var(--agfoui-muted)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(.widefat,.wp-list-table,.postbox,.card,.stuffbox,.notice,div.updated,div.error,.tablenav,.inside,.welcome-panel,.metabox-holder .postbox-header){background:var(--agfoui-surface)!important;color:var(--agfoui-text);border-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(.widefat thead th,.widefat thead td,.widefat tfoot th,.widefat tfoot td){background:var(--agfoui-subtle)!important;color:var(--agfoui-text)!important;border-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(.widefat td,.widefat th){border-color:var(--agfoui-line2)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content .striped>tbody>:nth-child(odd),html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content .alternate{background:var(--agfoui-subtle)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(.button,.button-secondary):not(.button-primary){background:var(--agfoui-subtle)!important;color:var(--agfoui-text)!important;border-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is(code,pre,kbd){color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content hr{border-color:var(--agfoui-line)}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is([style*="background:#fff"],[style*="background: #fff"],[style*="background-color:#fff"],[style*="background-color: #fff"],[style*="background:#ffffff"],[style*="background: #ffffff"],[style*="background:white"],[style*="background: white"]){background:var(--agfoui-surface)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content :is([style*="color:#333"],[style*="color: #333"],[style*="color:#222"],[style*="color:#111"],[style*="color:#000"],[style*="color: #000"],[style*="color:#1d2327"],[style*="color:#3c434a"]){color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpbody-content img{opacity:.96}
+html body.agfo-ui-v2.agfoui-theme-dark .agfoui-subnav a.is-active{color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfoui-theme-dark .agfoui-nav__link.is-active,html body.agfo-ui-v2.agfoui-theme-dark .agfoui-nav__link:hover{color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfoui-theme-dark #wpfooter{color:var(--agfoui-muted)}

@@ -1,0 +1,82 @@
+/* AGFO UI 1.8.0 — theme "Konsol soft 5 · Taş" (design: AGFOCERT Flow taslakları, Konsol-Soft-tas).
+   A colour layer over the shared layout: warm stone canvas, stone top band, stone-brown accent, tinted status pills.
+   Loaded after every adapter; all rules are scoped to body.agfoui-theme-tas, so the Beyaz theme is untouched. */
+
+/* ---------- tokens ---------- */
+body.agfo-ui-v2.agfoui-theme-tas{
+  --agfoui-text:#2d3136; --agfoui-text2:#555a61; --agfoui-text3:#666b72; --agfoui-muted:#8a857d;
+  --agfoui-bg:#f4f3f1; --agfoui-surface:#ffffff; --agfoui-subtle:#f9f8f6; --agfoui-hover:#efedea;
+  --agfoui-line:#e3e5e9; --agfoui-line2:#eef0f2; --agfoui-track:#e2ded8;
+  --agfoui-acc:#6b655c; --agfoui-acc-d:#524d46; --agfoui-focus:#8a7f6f;
+  --agfoui-band:#e8e5e0; --agfoui-acc-soft:#efedea; --agfoui-acc-ink:#48443e;
+  --agfoui-green:#465c48;  --agfoui-green-dot:#6f8a72;  --agfoui-green-bg:#eaefea;
+  --agfoui-blue:#3e5872;   --agfoui-blue-dot:#7189a3;   --agfoui-blue-bg:#e9eef3;
+  --agfoui-amber:#6f4f1a;  --agfoui-amber-dot:#b48a45;  --agfoui-amber-bg:#f7eedc;
+  --agfoui-red:#843a30;    --agfoui-red-dot:#b8675c;    --agfoui-red-bg:#f5e6e3;
+  --agfoui-gray:#53585e;   --agfoui-gray-dot:#a19c94;   --agfoui-gray-bg:#eeeff1;
+  --agfoui-purple:#5d5170; --agfoui-purple-dot:#8f84a3; --agfoui-purple-bg:#efecf3;
+  --agfoui-bar1:#6b655c; --agfoui-bar2:#8f877b; --agfoui-bar3:#b4a993; --agfoui-bar4:#a98378; --agfoui-bar5:#7d927e;
+  --agfoui-step-done:#6b655c; --agfoui-step-cur:#6b655c; --agfoui-step-up:#e2ded8;
+}
+
+/* ---------- canvas ---------- */
+html body.agfo-ui-v2.agfoui-theme-tas,
+html body.agfo-ui-v2.agfoui-theme-tas #wpwrap,
+html body.agfo-ui-v2.agfoui-theme-tas #wpcontent,
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody,
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content{background:var(--agfoui-bg)}
+html body.agfo-ui-v2.agfoui-theme-tas #wpfooter{background:var(--agfoui-bg);border-top-color:var(--agfoui-line)}
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content a:not([class]){color:var(--agfoui-acc)}
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content a:not([class]):hover{color:var(--agfoui-acc-d)}
+
+/* ---------- top band and sub tabs ---------- */
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav{background:var(--agfoui-band);border-bottom:0}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__mark{background:var(--agfoui-acc)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__link{color:var(--agfoui-text2)!important}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__link:hover{color:var(--agfoui-acc-ink)!important;background:rgba(255,255,255,.45)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__link.is-active{color:var(--agfoui-acc-ink)!important;border-bottom-color:var(--agfoui-acc)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__side a,body.agfo-ui-v2.agfoui-theme-tas .agfoui-nav__side button{color:var(--agfoui-text2)!important}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-subnav{background:#fff;border-top:0;border-bottom:1px solid var(--agfoui-line)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-subnav a{border-color:var(--agfoui-line);background:#fff}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-subnav a.is-active{border-color:var(--agfoui-acc);background:var(--agfoui-acc-soft);color:#524d46!important}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-lang a.is-active,body.agfo-ui-v2.agfoui-theme-tas .agfoui-lang strong{color:var(--agfoui-acc-ink)!important}
+
+/* ---------- tables: stone header row ---------- */
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-table th{background:var(--agfoui-subtle);font-weight:600}
+html body.agfo-ui-v2.agfoui-theme-tas table.agfo-table thead th,
+html body.agfo-ui-v2.agfoui-theme-tas table.agfo-table thead td,
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content .widefat thead th,
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content .widefat thead td,
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content .agfo-wrap table thead th{background:var(--agfoui-subtle)!important;font-weight:600!important;border-bottom-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfoui-theme-tas table.agfo-table tbody tr:hover td{background:#fbfaf8!important}
+
+/* ---------- status: tinted pill (design) ---------- */
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status{gap:0;padding:1px 7px;border-radius:3px;font-size:11.5px;font-weight:500;background:var(--agfoui-gray-bg)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status::before{display:none}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status--green{background:var(--agfoui-green-bg)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status--blue{background:var(--agfoui-blue-bg)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status--amber{background:var(--agfoui-amber-bg)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status--red{background:var(--agfoui-red-bg)}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-status--purple{background:var(--agfoui-purple-bg)}
+
+/* ---------- step marks: short bars (done filled, current ring, upcoming stone) ---------- */
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-step{width:10px;height:6px;border-radius:1px}
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-step.is-current{background:#fff;box-shadow:0 0 0 1.5px var(--agfoui-step-cur)}
+
+/* ---------- buttons ---------- */
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content .button-primary,
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-btn--primary{background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important}
+html body.agfo-ui-v2.agfoui-theme-tas #wpbody-content .button-primary:hover,
+body.agfo-ui-v2.agfoui-theme-tas .agfoui-btn--primary:hover{background:var(--agfoui-acc-d)!important;border-color:var(--agfoui-acc-d)!important}
+
+/* ---------- Flow screens ---------- */
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap a:not([class]),html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap table.agfo-table tbody a:not(.button):not([class*="btn"]){color:var(--agfoui-acc);font-weight:600}
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap a:not([class]):hover{color:var(--agfoui-acc-d)}
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap .agfo-btn-primary,
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap .button.button-primary{background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important}
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap .agfo-btn-primary:hover,
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-wrap .button.button-primary:hover{background:var(--agfoui-acc-d)!important;border-color:var(--agfoui-acc-d)!important}
+html body.agfo-ui-v2.agfoui-theme-tas.agfo-flow-admin .agfo-preoffer-next-edit-card a{color:var(--agfoui-text2)!important}
+
+/* ---------- admin-side Neo form (New Application) ---------- */
+body.agfoui-theme-tas #agfo-afneo-application-form{--agfoui-acc:#6b655c;--agfoui-acc-d:#524d46;--agfoui-line:#e3e5e9;--agfoui-line2:#eef0f2;--agfoui-focus:#8a7f6f;--p:#6b655c;--s:#6b655c}

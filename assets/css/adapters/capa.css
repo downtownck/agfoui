@@ -1,0 +1,49 @@
+/* AGFO UI 1.2.0 — AGFO Flow CAPA adapter (Faz 3). Scoped to body.agfo-ui-v2; loaded only on agfo-capa and agfo-capa-settings.
+   CAPA colors resolve from Flow variables (--capa-* -> --agfo-*), which the Flow adapter already bridges to AGFO UI. */
+
+html body.agfo-ui-v2 .agfo-capa{font-family:var(--agfoui-font)!important;font-size:13px!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-capa :is(h1,h2,h3,h4){font-family:var(--agfoui-font)!important;color:var(--agfoui-text)!important;letter-spacing:0!important;text-transform:none!important}
+
+/* page / detail headers: plain title area */
+html body.agfo-ui-v2 .agfo-capa :is(.capa-page-header,.capa-detail-header){background:transparent!important;background-image:none!important;border:0!important;border-bottom:1px solid var(--agfoui-line2)!important;border-radius:0!important;box-shadow:none!important;padding:0 0 12px!important;margin:0 0 12px!important}
+
+/* KPI cards: white, thin line, number + label; active card = dark outline */
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-grid{gap:10px!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-card{background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;color:var(--agfoui-text)!important;padding:12px 14px!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-card:hover{border-color:var(--agfoui-track)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-card.is-active{border-color:var(--agfoui-text)!important;background:#fff!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-card strong{font-size:22px!important;font-weight:600!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-card span:not(.dashicons):not(.capa-kpi-icon){color:var(--agfoui-text3)!important;font-size:12px!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-icon{background:transparent!important;border:0!important;color:var(--agfoui-text3)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-amber .capa-kpi-icon,html body.agfo-ui-v2 .agfo-capa .capa-kpi-orange .capa-kpi-icon{color:var(--agfoui-amber-dot)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-red .capa-kpi-icon{color:var(--agfoui-red-dot)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-purple .capa-kpi-icon{color:var(--agfoui-purple-dot)!important}
+html body.agfo-ui-v2 .agfo-capa .capa-kpi-blue .capa-kpi-icon{color:var(--agfoui-blue-dot)!important}
+
+/* cards: one level */
+html body.agfo-ui-v2 .agfo-capa .agfo-card{background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-capa :is(.capa-flow-shell,.agfo-ui-shell) .agfo-card{border:0!important;border-top:1px solid var(--agfoui-line2)!important;border-radius:0!important}
+html body.agfo-ui-v2 .agfo-capa :is(.response,.capa-evidence-item,.capa-review-result){background:#fff!important;border-color:var(--agfoui-line)!important;box-shadow:none!important;border-radius:var(--agfoui-radius-sm)!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-capa .agfo-preoffer-next-edit-card{border:0!important;border-bottom:1px solid var(--agfoui-line2)!important;box-shadow:none!important}
+
+/* tables */
+html body.agfo-ui-v2 .agfo-capa table th{background:#fff!important;color:var(--agfoui-text3)!important;font-weight:500!important;font-size:12px!important;text-transform:none!important;letter-spacing:0!important;border-bottom:1px solid var(--agfoui-line)!important}
+html body.agfo-ui-v2 .agfo-capa table td{border-bottom:1px solid var(--agfoui-line2)!important;background:#fff!important}
+html body.agfo-ui-v2 .agfo-capa table tr:hover td{background:var(--agfoui-hover)!important}
+
+/* tags: dot + colored text */
+html body.agfo-ui-v2 .agfo-capa .tag{display:inline-flex!important;align-items:center;gap:6px;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--agfoui-gray)!important;font-size:12.5px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;white-space:nowrap}
+html body.agfo-ui-v2 .agfo-capa .tag::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--agfoui-gray-dot)}
+html body.agfo-ui-v2 .agfo-capa :is(.tag.accepted,.tag.closed){color:var(--agfoui-green)!important} html body.agfo-ui-v2 .agfo-capa :is(.tag.accepted,.tag.closed)::before{background:var(--agfoui-green-dot)}
+html body.agfo-ui-v2 .agfo-capa :is(.tag.minor,.tag.waiting,.tag.revision){color:var(--agfoui-amber)!important} html body.agfo-ui-v2 .agfo-capa :is(.tag.minor,.tag.waiting,.tag.revision)::before{background:var(--agfoui-amber-dot)}
+html body.agfo-ui-v2 .agfo-capa :is(.tag.major,.tag.critical){color:var(--agfoui-red)!important} html body.agfo-ui-v2 .agfo-capa :is(.tag.major,.tag.critical)::before{background:var(--agfoui-red-dot)}
+html body.agfo-ui-v2 .agfo-capa :is(.tag.observation,.tag.under){color:var(--agfoui-blue)!important} html body.agfo-ui-v2 .agfo-capa :is(.tag.observation,.tag.under)::before{background:var(--agfoui-blue-dot)}
+html body.agfo-ui-v2 .agfo-capa :is(.tag.purple,.tag.appeal){color:var(--agfoui-purple)!important} html body.agfo-ui-v2 .agfo-capa :is(.tag.purple,.tag.appeal)::before{background:var(--agfoui-purple-dot)}
+
+/* buttons */
+html body.agfo-ui-v2 #wpbody-content .agfo-capa .capa-btn{min-height:32px;padding:4px 12px!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;background-image:none!important;color:var(--agfoui-text)!important;font-size:13px!important;font-weight:500!important;box-shadow:none!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-capa .capa-btn:hover{border-color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-capa :is(.capa-btn-primary,.capa-btn-success){background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important;font-weight:600!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-capa :is(.capa-btn-primary,.capa-btn-success):hover{background:var(--agfoui-acc-d)!important;border-color:var(--agfoui-acc-d)!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-capa .capa-btn-danger{color:var(--agfoui-red)!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-capa .capa-btn .dashicons{color:inherit!important}

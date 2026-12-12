@@ -1,0 +1,55 @@
+/* AGFO UI 1.2.0 — AGFO Flow Intake Review adapter (Faz 3). Scoped to body.agfo-ui-v2; loaded only on agfo-flow-intake-review. */
+
+/* header */
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-header{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 12px!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-header .agfo-page-title,html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-header h1{font-size:18px!important;font-weight:600!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-header p,html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-muted,html body.agfo-ui-v2 .agfo-ar-wrap .agfo-meta{color:var(--agfoui-text3)!important;font-size:12.5px}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-ar-kicker,.agfo-flow-review-kicker){color:var(--agfoui-text3)!important;text-transform:none!important;letter-spacing:0!important;font-size:12px!important;font-weight:500!important}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(h2,h3,h4){text-transform:none!important;letter-spacing:0!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-ar-wrap h3{font-size:14px!important;font-weight:600!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-version,html body.agfo-ui-v2 .agfo-ar-footer-version{display:none!important}
+
+/* list */
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-card{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-head{padding:0 0 8px!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-app-no{background:transparent!important;border:0!important;padding:0!important;font-family:var(--agfoui-mono)!important;font-size:12px!important;color:var(--agfoui-acc-d)!important;font-weight:500!important;white-space:nowrap}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-actions{display:inline-flex!important;gap:6px;flex-wrap:nowrap!important;white-space:nowrap}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-actions .agfo-btn,html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-actions .agfo-btn.agfo-btn-primary{background:#fff!important;border-color:var(--agfoui-line)!important;color:var(--agfoui-text)!important;font-weight:600!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-actions .agfo-btn:hover{border-color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-delete{color:var(--agfoui-red)!important;font-weight:500!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-list-table td{vertical-align:middle!important}
+
+/* review status badges: dot + colored text */
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge{display:inline-flex!important;align-items:center;gap:6px;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;color:var(--agfoui-gray)!important;font-size:12.5px!important;font-weight:600!important;text-transform:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--agfoui-gray-dot)}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-ar-badge-approved,.agfo-ar-badge-locked){color:var(--agfoui-green)!important} html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-ar-badge-approved,.agfo-ar-badge-locked)::before{background:var(--agfoui-green-dot)}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-conditional{color:var(--agfoui-amber)!important} html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-conditional::before{background:var(--agfoui-amber-dot)}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-in{color:var(--agfoui-blue)!important} html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-in::before{background:var(--agfoui-blue-dot)}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-rejected{color:var(--agfoui-red)!important} html body.agfo-ui-v2 .agfo-ar-wrap .agfo-ar-badge-rejected::before{background:var(--agfoui-red-dot)}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-badge.agfo-ar-badge::before{display:block}
+
+/* review form: one outer card per block, inner blocks flat */
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-flow-review-hero,.agfo-flow-review-card,.agfo-flow-review-decision,.agfo-flow-review-timeline,.agfo-ar-card){background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-card .agfo-flow-review-card,html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-section{background:transparent!important;border:0!important;border-top:1px solid var(--agfoui-line2)!important;border-radius:0!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-flow-review-section-head,.agfo-flow-review-process-head,.agfo-flow-review-card-head){background:#fff!important;border-color:var(--agfoui-line2)!important;color:var(--agfoui-text)!important;text-transform:none!important;letter-spacing:0!important}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-flow-review-decision-question,.agfo-flow-review-lock,.agfo-flow-review-source,.agfo-ar-source,.agfo-ar-native-source){background:#fff!important;border-color:var(--agfoui-line)!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-process-table{border-color:var(--agfoui-line)!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-process-row{border-color:var(--agfoui-line2)!important;background:#fff!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-question{border-color:var(--agfoui-line2)!important;background:#fff!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-question-text{color:var(--agfoui-text)!important;font-weight:500!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-actionbar{background:#fff!important;border:0!important;border-top:1px solid var(--agfoui-line)!important;border-radius:0!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-timeline-count{background:transparent!important;border:0!important;color:var(--agfoui-text3)!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-timeline-dot{background:var(--agfoui-track)!important;box-shadow:none!important}
+
+/* Yes / No / N/A choices */
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-flow-review-choice,.agfo-ar-radio,.agfo-flow-review-na-toggle){border-color:var(--agfoui-line)!important;background:#fff!important;box-shadow:none!important;border-radius:var(--agfoui-radius-sm)!important;color:var(--agfoui-text2)!important}
+html body.agfo-ui-v2 .agfo-ar-wrap :is(.agfo-flow-review-choice,.agfo-ar-radio):has(input:checked){border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important;font-weight:600!important;background:#fff!important}
+
+/* alerts: colored text, thin marker */
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-alert{background:#fff!important;border:0!important;border-left:3px solid var(--agfoui-amber-dot)!important;border-radius:0!important;box-shadow:none!important;color:var(--agfoui-amber)!important;padding:6px 0 6px 10px!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-review-alert *{color:inherit!important}
+
+/* buttons */
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-btn{min-height:32px;padding:4px 12px!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;color:var(--agfoui-text)!important;font-weight:500!important;box-shadow:none!important;text-decoration:none!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-btn.agfo-flow-btn-primary{background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important;font-weight:600!important}
+html body.agfo-ui-v2 .agfo-ar-wrap .agfo-flow-btn:hover{border-color:var(--agfoui-text)!important}

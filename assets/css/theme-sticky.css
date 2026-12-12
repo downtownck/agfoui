@@ -1,0 +1,5 @@
+/* AGFO UI 1.10.0 — top bar position: below the WordPress toolbar when it shows, at the very top when it does not, or not sticky. */
+html body.agfo-ui-v2.agfoui-no-adminbar .agfoui-nav{top:0!important}
+html body.agfo-ui-v2.agfoui-nav-static .agfoui-nav{position:relative!important;top:auto!important}
+body.agfo-ui-v2 .agfoui-appearance-link{text-decoration:none!important}
+body.agfo-ui-v2.agfoui-no-ask .agfo-comm-launcher-floating{display:none!important}

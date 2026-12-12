@@ -1,0 +1,96 @@
+1.15.0 - Canlı renk temaları (7 adet, geçişli üst bant ve sol menü); Menü Düzenle ekranı (agfo-ui-menu): gizle, sırala, yeniden adlandır, gruplar arası taşı, Flow sayfası ekle, varsayılana dön.
+Tarih: 2026-12-04
+Eski Versiyon: 1.13.0
+Yeni Versiyon: 1.14.0
+Değişiklik Tipi: MINOR — Domain Center Yeşil ve Turuncu temaları
+Değişen Dosyalar:
+- agfo-ui.php, assets/themes.json, assets/css/theme-palettes.css, assets/css/theme-dc.css, revision.txt
+
+Özet:
+- Domain Center Yeşil: koyu yeşilden laciverte geçişli üst bant ve sol menü, zümrüt seçili öğe.
+- Domain Center Turuncu: turuncudan laciverte geçişli üst bant ve sol menü, kehribar seçili öğe.
+- Üç Domain Center teması ortak kuralları paylaşır; renkler değişkenlerden gelir.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+
+Tarih: 2026-12-04
+Eski Versiyon: 1.12.0
+Yeni Versiyon: 1.13.0
+Değişiklik Tipi: MINOR — Domain Center teması
+Değişen Dosyalar:
+- agfo-ui.php, assets/themes.json, assets/css/theme-palettes.css, assets/css/theme-dc.css (yeni), revision.txt
+
+Özet:
+- "Domain Center" teması: AGFO Domain Center renkleri — mavi-mor geçişli üst bant ve sol menü, mercan renkli seçili öğe, canlı vurgu renkleri.
+- Üst çubuktaki Görünüm bağlantısı EN / TR diline uyar.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+
+Tarih: 2026-12-04
+Eski Versiyon: 1.11.0
+Yeni Versiyon: 1.12.0
+Değişiklik Tipi: MINOR — Sol menü, Arayüz seçimi, ince kaydırma çubukları
+Değişen Dosyalar:
+- agfo-ui.php, assets/css/theme-sidebar.css (yeni), revision.txt
+
+Özet:
+- Görünüm › Arayüz: Yeni / Klasik. Klasik görünümden yeni görünüme buradan dönülür.
+- Görünüm › Menü: Üst / Sol. Sol seçilince menü, açılır kapanır gruplarla sol panelde; her temada çalışır.
+- Kaydırma çubukları ince ve tema renginde; sol panelde fareyle üzerine gelince görünür.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+
+Tarih: 2026-12-04
+Eski Versiyon: 1.10.1
+Yeni Versiyon: 1.11.0
+Değişiklik Tipi: MINOR — Sor / Bilgi İste anahtarı, koyu tema düzeltmeleri
+Değişen Dosyalar:
+- agfo-ui.php, assets/css/theme-sticky.css, assets/css/theme-dark-auto.css, revision.txt
+
+Özet:
+- Görünüm ekranına "Sor / Bilgi İste düğmesi" anahtarı eklendi (Flow Communication yüzen düğmesi).
+- Koyu temalar: nötr yüzeyler renk doygunluğuna göre bulunuyor (arduvaz griler dahil); koyu renkli yazı ve bağlantılar açık durum renklerine dönüyor.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+
+Tarih: 2026-12-04
+Eski Versiyon: 1.10.0
+Yeni Versiyon: 1.10.1
+Değişiklik Tipi: PATCH — Koyu temalarda kartlar
+Değişen Dosyalar:
+- agfo-ui.php, assets/css/theme-dark-auto.css, revision.txt
+
+Özet:
+- Koyu tema kuralları artık Flow ailesi eklentilerinin kendi stillerinden de üretiliyor (Flow sayfaları, CAPA, Intake Review, Invoice, Calendar, Communication, Neo): kartlar, filtre çubukları ve zaman çizelgeleri koyu yüzeye geçer; renkli rozetler rengini korur.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+
+Tarih: 2026-12-04
+Eski Versiyon: 1.9.2
+Yeni Versiyon: 1.10.0
+Değişiklik Tipi: MINOR — On tema ve Görünüm ekranı
+Değişen Dosyalar:
+- agfo-ui.php
+- assets/themes.json, assets/css/theme-palettes.css, theme-layer.css, theme-dark.css, theme-dark-auto.css, theme-sticky.css (yeni)
+- revision.txt, version-history.json, readme.txt
+
+Özet:
+- On tema: açık Taş, Beyaz, Krem, Zeytin, Deniz, Lavanta; koyu Gece, Lacivert, Orman, Kömür.
+- Görünüm ekranı (Flow menüsünde, yöneticiler): tema seçimi canlı önizlemeli, "Üst menü kaydırınca üstte sabit kalsın" ayarı.
+- Üst menü, WordPress araç çubuğu gizliyken (flow.agfo.app) en üste oturur; yazıların üstüne binmez.
+- Taş renk katmanı ortak katmana çevrildi; renkler tema paletinden gelir.
+
+Geriye Uyumluluk: Evet. Migration: Hayır.
+
+----------------------------------------
+

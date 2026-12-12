@@ -1,0 +1,21 @@
+/* AGFO UI 1.4.0 — BRCGS Certificate Generator adapter (Faz 5). Loaded on brcgs-cert and agfo-tablo-ayarlari.
+   Only the admin chrome (page title, form cards, fields, buttons, record table) is restyled.
+   The certificate preview (.certificate-container), the certificate templates, PDF output and public search/QR shortcodes are untouched. */
+
+html body.agfo-ui-v2 #wpbody-content > .wrap{margin:0!important;padding:14px 20px 24px!important;max-width:none!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap > h1{color:var(--agfoui-text)!important;font-size:18px!important;font-weight:600!important;margin:0 0 12px!important;padding:0!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-layout-wrap .agfo-lead{color:var(--agfoui-text3)!important;font-size:12.5px!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-layout-wrap .agfo-card,html body.agfo-ui-v2 #wpbody-content > .wrap > .card{background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;max-width:none!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-layout-wrap .agfo-card :is(h2,h3){color:var(--agfoui-text)!important;font-size:13.5px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-layout-wrap .agfo-field label{color:var(--agfoui-text3)!important;font-size:12.5px!important;font-weight:500!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-multi{border-color:var(--agfoui-line)!important;box-shadow:none!important;border-radius:var(--agfoui-radius-sm)!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-multi__top{background:#fff!important;border-color:var(--agfoui-line2)!important}
+/* buttons outside the certificate preview */
+html body.agfo-ui-v2 #wpbody-content .agfo-actions :is(.btn,.button),html body.agfo-ui-v2 #wpbody-content .toolbar :is(.btn,.button){min-height:32px;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;background-image:none!important;color:var(--agfoui-text)!important;font-weight:500!important;box-shadow:none!important;text-shadow:none!important}
+html body.agfo-ui-v2 #wpbody-content .agfo-actions :is(.btn-primary,.button-primary),html body.agfo-ui-v2 #wpbody-content .toolbar :is(.btn-primary,.button-primary){background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important;font-weight:600!important}
+/* record table */
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat{border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat thead th{background:#fff!important;color:var(--agfoui-text3)!important;font-weight:500!important;font-size:12px!important;border-bottom:1px solid var(--agfoui-line)!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat tbody td{background:#fff!important;border-bottom:1px solid var(--agfoui-line2)!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat tbody tr:hover td{background:var(--agfoui-hover)!important}
+/* the certificate preview keeps its own fonts: shell.css excludes .certificate-container from the UI font rule */

@@ -1,0 +1,23 @@
+/* AGFO UI 1.0.0 — design tokens, "Konsol · Beyaz" (white screens, color only on status marks, status text and chart bars). */
+body.agfo-ui-v2{
+  --agfoui-font:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --agfoui-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --agfoui-fs:13px; --agfoui-fs-sm:12px; --agfoui-fs-xs:11.5px; --agfoui-fs-lg:15px; --agfoui-fs-xl:18px;
+  --agfoui-text:#2d3136; --agfoui-text2:#555a61; --agfoui-text3:#666b72; --agfoui-muted:#8a9097;
+  --agfoui-bg:#ffffff; --agfoui-surface:#ffffff; --agfoui-subtle:#f6f7f8; --agfoui-hover:#f6f7f8;
+  --agfoui-line:#e8eaed; --agfoui-line2:#f1f2f4; --agfoui-track:#e3e5e8;
+  --agfoui-acc:#3f464e; --agfoui-acc-d:#2d3238; --agfoui-focus:#5b8fc7;
+  --agfoui-radius:6px; --agfoui-radius-sm:4px;
+  /* status: text color / dot color */
+  --agfoui-green:#2f7a55;  --agfoui-green-dot:#4f9e78;
+  --agfoui-blue:#3a6ea5;   --agfoui-blue-dot:#5b8fc7;
+  --agfoui-amber:#9a6516;  --agfoui-amber-dot:#d9952e;
+  --agfoui-red:#b0413e;    --agfoui-red-dot:#d0605b;
+  --agfoui-gray:#5f656c;   --agfoui-gray-dot:#a3a8ae;
+  --agfoui-purple:#6b5b95; --agfoui-purple-dot:#9a8cc4;
+  /* chart bars */
+  --agfoui-bar1:#7a9cc6; --agfoui-bar2:#9a8cc4; --agfoui-bar3:#d9a55a; --agfoui-bar4:#d98a7e; --agfoui-bar5:#6fb08e;
+  /* step marks */
+  --agfoui-step-done:#4f9e78; --agfoui-step-cur:#d9952e; --agfoui-step-up:#e3e5e8;
+  --agfoui-nav-h:46px;
+}

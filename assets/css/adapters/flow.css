@@ -1,0 +1,241 @@
+/* AGFO UI 1.0.0 — AGFOCERT Flow adapter (Faz 1: shell, Dashboard, Applications and Jobs lists, shared Flow components).
+   Every rule is scoped to body.agfo-ui-v2.agfo-flow-admin, so the classic look is untouched while the switch is off. */
+
+/* page frame */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap,
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap.agfo-laravel-shell,
+html body.agfo-ui-v2.agfo-flow-admin.agfo-applications-screen .agfo-wrap.agfo-laravel-shell:has(.agfo-applications-list-table){max-width:none!important;margin:0!important;padding:14px 20px 24px!important;background:#fff!important;color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h1,html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h2,html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h3,html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h4{color:var(--agfoui-text);letter-spacing:0}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h2{font-size:15px;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h3{font-size:13.5px;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap a{color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-theme-toggle{display:none!important}
+
+/* page header: title only; Flow name and version move to the footer line */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header,html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header.agfo-page-header-slim{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;min-height:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header .agfo-app-eyebrow,html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header .agfo-version-mini{display:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header .agfo-page-title,html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header .agfo-page-title-link{color:var(--agfoui-text)!important;font-size:18px!important;font-weight:600!important;text-decoration:none!important;line-height:1.3}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-page-header-actions{display:flex;gap:6px}
+html body.agfo-ui-v2.agfo-flow-admin hr.wp-header-end{margin:0;border:0}
+
+/* buttons */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;background-image:none!important;color:var(--agfoui-text)!important;font-size:13px!important;font-weight:500!important;box-shadow:none!important;text-decoration:none!important;line-height:1.3}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn:hover{background:var(--agfoui-hover)!important;border-color:var(--agfoui-track)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-sm{min-height:28px;padding:3px 10px!important;font-size:12.5px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-primary,html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-green{background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important;font-weight:600!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-primary:hover,html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-green:hover{background:var(--agfoui-acc-d)!important;border-color:var(--agfoui-acc-d)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-danger{background:#fff!important;border-color:var(--agfoui-line)!important;color:var(--agfoui-red)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.agfo-btn-danger:hover{border-color:var(--agfoui-red-dot)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-btn.disabled,html body.agfo-ui-v2.agfo-flow-admin .agfo-btn[disabled]{opacity:.45;pointer-events:none}
+
+/* form controls */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-input,html body.agfo-ui-v2.agfo-flow-admin .agfo-select,html body.agfo-ui-v2.agfo-flow-admin .agfo-textarea,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-input{min-height:32px;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;color:var(--agfoui-text)!important;font-size:13px!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-input:focus,html body.agfo-ui-v2.agfo-flow-admin .agfo-select:focus,html body.agfo-ui-v2.agfo-flow-admin .agfo-textarea:focus,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-input:focus{border-color:var(--agfoui-focus)!important;box-shadow:0 0 0 1px var(--agfoui-focus)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-label,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-label{color:var(--agfoui-text2);font-size:12.5px;font-weight:500}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-meta,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-meta,html body.agfo-ui-v2.agfo-flow-admin .agfo-field-hint{color:var(--agfoui-text3)!important;font-size:12px}
+
+/* filter and bulk bars */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-list-filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-list-filter-bar .agfo-filter-search{min-width:280px}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-list-bulk-bar{display:flex;align-items:center;gap:6px;margin:0 0 8px;padding:0;background:transparent;border:0}
+
+/* list tables */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-taxonomy-table-wrap{border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;background:#fff!important;overflow-x:auto}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table.widefat{border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;font-size:13px!important;line-height:1.4}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table thead th,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table thead td{padding:8px 12px!important;background:#fff!important;color:var(--agfoui-text3)!important;font-size:12px!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important;border-bottom:1px solid var(--agfoui-line)!important;white-space:nowrap}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table thead th a,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table .agfo-sort-link{color:var(--agfoui-text3)!important;text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody td,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody th{padding:8px 12px!important;background:#fff!important;color:var(--agfoui-text)!important;border-bottom:1px solid var(--agfoui-line2)!important;border-top:0!important;vertical-align:middle!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody tr:nth-child(odd) td,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody tr:nth-child(even) td{background:#fff!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody tr:hover td{background:var(--agfoui-hover)!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table tbody tr:last-child td{border-bottom:0!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table code,html body.agfo-ui-v2.agfo-flow-admin .agfo-link code{color:var(--agfoui-acc-d)!important;font-size:12px!important;font-weight:500}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-link{text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-link:hover code{text-decoration:underline;text-underline-offset:2px}
+
+/* status column: text + step marks (done green, current amber ring, upcoming gray) */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-status-text{color:var(--agfoui-text2)!important;font-size:12.5px!important;font-weight:500}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-status-link:hover .agfo-status-text{color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-steps{gap:3px!important;margin-top:5px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-step{flex:0 0 12px!important;width:12px!important;height:14px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-step i{flex:0 0 9px!important;width:9px!important;height:9px!important;background:var(--agfoui-step-up)!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-step.is-done i{background:var(--agfoui-step-done)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-step.is-current i{background:#fff!important;box-shadow:inset 0 0 0 2.5px var(--agfoui-step-cur)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-sep{background:var(--agfoui-track)!important;height:12px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quick-count{color:var(--agfoui-text3)!important;font-family:var(--agfoui-mono)!important;font-size:11px!important}
+
+/* badges become dot + colored text */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge{display:inline-flex!important;align-items:center;gap:6px;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--agfoui-gray)!important;font-size:12.5px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;white-space:nowrap}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--agfoui-gray-dot)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-green,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge.is-current{color:var(--agfoui-green)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-green::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge.is-current::before{background:var(--agfoui-green-dot)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-blue,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge.is-potential{color:var(--agfoui-blue)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-blue::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-type-badge.is-potential::before{background:var(--agfoui-blue-dot)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-red,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge--bad{color:var(--agfoui-red)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-red::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge--bad::before{background:var(--agfoui-red-dot)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-amber,html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-yellow,html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-orange,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge--warn{color:var(--agfoui-amber)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-amber::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-yellow::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-badge-orange::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-status-badge--warn::before{background:var(--agfoui-amber-dot)}
+
+/* row actions */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-action-link{color:var(--agfoui-text2)!important;font-size:12.5px;text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-action-link:hover{color:var(--agfoui-text)!important;text-decoration:underline!important;text-underline-offset:2px}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-action-link.agfo-action-link-primary{color:var(--agfoui-text)!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-action-link.agfo-delete-link{color:var(--agfoui-red)!important}
+
+/* pagination */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-list-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0;background:transparent;border:0;color:var(--agfoui-text3);font-size:12.5px}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-list-page-indicator{color:var(--agfoui-text3);font-size:12.5px;padding:0 6px}
+
+/* cards and panels: one thin line, no shadow, no gradient */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-form-card,.agfo-flow-full-card,.agfo-info-card,.agfo-flow-action-card,.agfo-section,.agfo-ui-section,.agfo-card,.agfo-dash2-card,.agfo-dash2-kpi,.agfo-dash2-shortcuts,.agfo-dash2-attention){background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-empty{color:var(--agfoui-text3);background:transparent;border:0}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-hub-note{color:var(--agfoui-text3);font-size:12.5px}
+
+/* Dashboard */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2{gap:10px}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hero{background:#fff!important;background-image:none!important;border:0!important;border-bottom:1px solid var(--agfoui-line2)!important;border-radius:0!important;box-shadow:none!important;color:var(--agfoui-text)!important;padding:0 0 14px!important;margin-bottom:12px}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hero *{color:inherit}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hero h2{font-size:16px!important;font-weight:600!important;margin:4px 0!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hero p,html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-kicker{color:var(--agfoui-text3)!important;font-size:12.5px!important;text-transform:none!important;letter-spacing:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hstat{background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;padding:10px 14px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hstat strong{display:block;font-size:22px!important;font-weight:600!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-hstat span{color:var(--agfoui-text3)!important;font-size:12px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-kpi-label{color:var(--agfoui-text3)!important;font-size:12.5px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-card-head{background:#fff!important;border-bottom:0!important;color:var(--agfoui-text)!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-tab{background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;color:var(--agfoui-text2)!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-tab.is-active,html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-tab[aria-selected="true"]{border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-row{border-bottom:1px solid var(--agfoui-line2)!important;background:#fff!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-row:hover{background:var(--agfoui-hover)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-stage{color:var(--agfoui-amber)!important;background:transparent!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-viewall,html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-open{color:var(--agfoui-text2)!important}
+/* the shortcut grid duplicates the top menu */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-dash2-shortcuts .agfo-dash2-nav{display:none}
+
+/* Options hub */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-options-heading{margin:18px 0 8px!important;font-size:13px!important;font-weight:600!important;color:var(--agfoui-text2)!important;text-transform:none!important;letter-spacing:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-options-version{display:none}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-switch-card{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;padding:12px 14px;border:1px solid var(--agfoui-line);border-radius:var(--agfoui-radius);background:#fff}
+
+/* 1.0.0 fix: row actions on one line, record numbers never wrap */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-application-action-links,html body.agfo-ui-v2.agfo-flow-admin .agfo-action-links{display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center;gap:10px!important;white-space:nowrap!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-application-action-links .agfo-action-link::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-application-action-links .agfo-action-link::after,html body.agfo-ui-v2.agfo-flow-admin .agfo-action-links .agfo-action-link::before,html body.agfo-ui-v2.agfo-flow-admin .agfo-action-links .agfo-action-link::after{content:none!important;display:none!important}
+html body.agfo-ui-v2.agfo-flow-admin table.agfo-table .agfo-link,html body.agfo-ui-v2.agfo-flow-admin table.agfo-table code{white-space:nowrap!important}
+
+/* ===== Faz 2: Application detail and step screens (Quotation, Application Edit, Application Review,
+   Certification Records, Contract) and Job step screens (Assignment, Audit Plan, Audit Execution,
+   NC/CAPA Closure, Technical Review, BRCGS Audit Report, Certification), Records and Options. ===== */
+html body.agfo-ui-v2.agfo-flow-admin{--agfoui-v2-p:1}
+
+/* workspace wrappers: plain white, no outer frame */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-quotation-workspace,.agfo-quotation-panel,.agfo-ui-actions,.agfo-tr-form-workspace,.agfo-audit-plan-overview-body,.agfo-audit-execution-team-wrap){background:#fff!important;background-image:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-workspace{padding:0!important;margin:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-panel{padding:12px 0 0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-actions{padding:12px 0!important;border-top:1px solid var(--agfoui-line2)!important}
+
+/* previous / next step row */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-next-edit-card{background:#fff!important;border:0!important;border-bottom:1px solid var(--agfoui-line2)!important;border-radius:0!important;box-shadow:none!important;padding:6px 0 10px!important;margin:0 0 4px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-next-edit-card a{color:var(--agfoui-text2)!important;font-size:12.5px;text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-next-edit-card a:hover{color:var(--agfoui-text)!important}
+
+/* step tabs (Firma Bilgileri / Teklif / Dokümanlar ...) */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tabs{display:flex;gap:4px;flex-wrap:wrap;padding:8px 0!important;margin:0!important;background:#fff!important;border:0!important;border-bottom:1px solid var(--agfoui-line2)!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tab{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:3px 10px!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;color:var(--agfoui-text2)!important;font-size:12.5px!important;font-weight:500!important;box-shadow:none!important;text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tab:hover{border-color:var(--agfoui-track)!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tab.is-active{border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important;font-weight:600!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tab::after,html body.agfo-ui-v2.agfo-flow-admin .agfo-quotation-tab::before{display:none!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-quotation-heading-icon,.agfo-section-icon,.agfo-portal-card-icon){background:transparent!important;border:0!important;box-shadow:none!important;color:var(--agfoui-text3)!important}
+
+/* first-level cards: one thin line */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-shell,.agfo-nc-capa-card,.agfo-grading-panel,.agfo-log-card,.agfo-standard-card,.agfo-hub-card,.agfo-report-card,.agfo-report-filter,.agfo-core-gate,.agfo-core-hero,.agfo-standards-toolbar,.agfo-tr-table-wrap,.agfoapg-preview-scroll){background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;color:var(--agfoui-text)}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-form-card,.agfo-ui-shell,.agfo-ui-section,.agfo-nc-capa-card,.agfo-grading-panel){margin-bottom:10px!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-section{background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important}
+
+/* nested boxes: no frame, no fill — content separated by spacing and hairlines only */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-form-card,.agfo-ui-shell,.agfo-ui-section,.agfo-flow-full-card,.agfo-nc-capa-card) :is(.agfo-form-card,.agfo-ui-section,.agfo-info-card,.agfo-flow-action-card,.agfo-preoffer-facts,.agfo-contract-info-grid,.agfo-nc-capa-facts,.agfo-ui-grid,.agfo-section){background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-preoffer-facts,.agfo-contract-info-grid,.agfo-nc-capa-facts,.agfo-ui-grid){background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-shell,.agfo-ui-section) .agfo-ui-section{border-top:1px solid var(--agfoui-line2)!important;margin:0!important}
+
+/* label / value facts */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-preoffer-fact,.agfo-info-row) > :first-child,html body.agfo-ui-v2.agfo-flow-admin .agfo-info-label,html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-fact span{color:var(--agfoui-text3)!important;font-size:12.5px!important;font-weight:400!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-info-val,html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-fact strong{color:var(--agfoui-text)!important;font-size:13px!important;font-weight:500!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-section-title,.agfo-ui-section-title,.agfo-form-card > h2,.agfo-form-card > h3,.agfo-ui-section > h2,.agfo-ui-section > h3){color:var(--agfoui-text)!important;font-size:13.5px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;background:transparent!important;border:0!important}
+
+/* chips and pills: neutral outline, no fill */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-chip,.agfo-auth-chip,.agfo-version-pill){background:#fff!important;border:1px solid var(--agfoui-line)!important;color:var(--agfoui-text2)!important;border-radius:var(--agfoui-radius-sm)!important;box-shadow:none!important;font-weight:500!important}
+
+/* notes and warnings: colored text with a thin marker, no filled box */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-alert,.agfo-grading-suggestion,.agfo-core-note,.agfo-portal-notice){background:#fff!important;background-image:none!important;border:0!important;border-left:3px solid var(--agfoui-blue-dot)!important;border-radius:0!important;box-shadow:none!important;color:var(--agfoui-blue)!important;padding:6px 0 6px 10px!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-alert--warn,.agfo-grading-suggestion,.agfo-core-note){border-left-color:var(--agfoui-amber-dot)!important;color:var(--agfoui-amber)!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-alert--bad,.agfo-ui-alert--error,.agfo-ui-alert--danger){border-left-color:var(--agfoui-red-dot)!important;color:var(--agfoui-red)!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-alert--ok,.agfo-ui-alert--good,.agfo-ui-alert--success){border-left-color:var(--agfoui-green-dot)!important;color:var(--agfoui-green)!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-ui-alert,.agfo-grading-suggestion,.agfo-core-note) *{color:inherit}
+html body.agfo-ui-v2 #wpbody-content .notice{background:#fff!important;border-top:0!important;border-right:0!important;border-bottom:0!important;border-left-width:3px!important;padding:6px 10px!important;margin:0 20px 10px!important}
+html body.agfo-ui-v2 #wpbody-content .notice-warning{border-left-color:var(--agfoui-amber-dot)!important;color:var(--agfoui-amber)}
+html body.agfo-ui-v2 #wpbody-content .notice-error{border-left-color:var(--agfoui-red-dot)!important;color:var(--agfoui-red)}
+html body.agfo-ui-v2 #wpbody-content .notice-success{border-left-color:var(--agfoui-green-dot)!important;color:var(--agfoui-green)}
+html body.agfo-ui-v2 #wpbody-content .notice-info{border-left-color:var(--agfoui-blue-dot)!important;color:var(--agfoui-blue)}
+html body.agfo-ui-v2 #wpbody-content .notice p{color:inherit}
+
+/* Flow's own buttons (agfo-ui-button) */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-button{min-height:32px;padding:4px 12px!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius-sm)!important;background:#fff!important;background-image:none!important;color:var(--agfoui-text)!important;font-size:13px!important;font-weight:500!important;box-shadow:none!important;text-decoration:none!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-button:hover{background:var(--agfoui-hover)!important;border-color:var(--agfoui-track)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-button.agfo-ui-button--primary,html body.agfo-ui-v2 #wpbody-content .button.button-primary{background:var(--agfoui-acc)!important;border-color:var(--agfoui-acc)!important;color:#fff!important;font-weight:600!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-ui-button.agfo-ui-button--primary:hover,html body.agfo-ui-v2 #wpbody-content .button.button-primary:hover{background:var(--agfoui-acc-d)!important;border-color:var(--agfoui-acc-d)!important}
+
+/* activity log */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-log-action{background:transparent!important;color:var(--agfoui-text2)!important;padding:0!important;font-weight:600}
+
+/* Technical Review choices */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-tr-choice{border-color:var(--agfoui-line)!important;background:#fff!important;box-shadow:none!important;border-radius:var(--agfoui-radius-sm)!important}
+
+/* Records: Standards, Personnel chips, Process Map */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-core-dep{background:#fff!important;border-color:var(--agfoui-line)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-hub-note{background:transparent!important;border:0!important;padding:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-hub-card:hover{border-color:var(--agfoui-track)!important}
+
+/* BRCGS Audit Report (Rapor Studio): white surfaces; color kept only on item states */
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-brs-top,.agfo-brs-heading,.agfo-brs-editor,.agfo-brs-sheet,.agfo-brs-sidebar,.agfo-brs-footer){background:#fff!important;background-image:none!important;border-color:var(--agfoui-line)!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-brs-instructions,.agfo-brs-current){background:#fff!important;border-color:var(--agfoui-line2)!important;color:var(--agfoui-text2)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-field-label{background:transparent!important;color:var(--agfoui-text3)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-sidebar summary{background:#fff!important;border-bottom:1px solid var(--agfoui-line2)!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-tree-link.pending{background:transparent!important;color:var(--agfoui-amber)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-status{background:transparent!important;color:var(--agfoui-amber)!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-next-edit-card :is(a,.agfo-btn,button){background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;color:var(--agfoui-text2)!important;font-weight:500!important;box-shadow:none!important;min-height:30px;padding:4px 12px!important;border-radius:var(--agfoui-radius-sm)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-preoffer-next-edit-card :is(a,.agfo-btn,button):hover{border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-preoffer-next-edit-card .button,html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-preoffer-next-edit-card .button.button-primary{background:#fff!important;border:1px solid var(--agfoui-line)!important;color:var(--agfoui-text2)!important;font-weight:500!important;box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-preoffer-next-edit-card .button:hover{border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content :is(.agfo-quotation-workspace,.agfo-quotation-panel,.agfo-quotation-panel.is-active,.agfo-ui-actions){background:#fff!important;background-image:none!important;border:0!important;box-shadow:none!important}
+
+/* Token bridge: Flow's own palette variables resolve to the AGFO UI palette while the new look is on.
+   Declared with !important on the same elements Flow declares them on (body, .agfo-wrap, .agfo-laravel-shell). */
+html body.agfo-ui-v2.agfo-flow-admin,html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap,html body.agfo-ui-v2.agfo-flow-admin .agfo-laravel-shell{
+  --agfo-q-bg:#fff!important;--agfo-q-surface:#fff!important;--agfo-q-subtle:#fff!important;--agfo-q-border:var(--agfoui-line)!important;--agfo-q-text:var(--agfoui-text)!important;--agfo-q-muted:var(--agfoui-text3)!important;--agfo-q-primary:var(--agfoui-acc)!important;--agfo-q-primary-dark:var(--agfoui-acc-d)!important;
+  --agfo-w-bg:#fff!important;--agfo-w-surface:#fff!important;--agfo-w-subtle:#fff!important;--agfo-w-border:var(--agfoui-line)!important;--agfo-w-text:var(--agfoui-text)!important;--agfo-w-muted:var(--agfoui-text3)!important;--agfo-w-primary:var(--agfoui-acc)!important;--agfo-w-primary-dark:var(--agfoui-acc-d)!important;
+  --agfo-app-bg:#fff!important;--agfo-app-surface:#fff!important;--agfo-app-subtle:#fff!important;--agfo-app-border:var(--agfoui-line)!important;--agfo-app-text:var(--agfoui-text)!important;--agfo-app-muted:var(--agfoui-text3)!important;--agfo-app-primary:var(--agfoui-acc)!important;--agfo-app-primary-dark:var(--agfoui-acc-d)!important;
+  --agfo-color-canvas:#fff!important;--agfo-color-surface:#fff!important;--agfo-color-surface-subtle:#fff!important;--agfo-color-line:var(--agfoui-line)!important;--agfo-color-line-strong:var(--agfoui-track)!important;--agfo-color-text:var(--agfoui-text)!important;--agfo-color-muted:var(--agfoui-text3)!important;
+  --agfo-color-primary:var(--agfoui-acc)!important;--agfo-color-primary-hover:var(--agfoui-acc-d)!important;--agfo-color-primary-soft:#f6f7f8!important;--agfo-color-success:var(--agfoui-green)!important;--agfo-color-warning:var(--agfoui-amber)!important;--agfo-color-danger:var(--agfoui-red)!important;
+  --agfo-font-sans:var(--agfoui-font)!important;--agfo-font-mono:var(--agfoui-mono)!important;
+  --agfo-radius-card:6px!important;--agfo-radius-control:4px!important;--agfo-radius-hero:6px!important;
+  --agfo-shadow-xs:none!important;--agfo-shadow-sm:none!important;--agfo-shadow-md:none!important;
+  --agfo-ui-accent:var(--agfoui-acc)!important;--agfo-ui-bg-shell:#fff!important;--agfo-ui-border:var(--agfoui-line)!important;--agfo-ui-border-head:var(--agfoui-line)!important;--agfo-ui-border-shell:var(--agfoui-line)!important;--agfo-ui-border-soft:var(--agfoui-line2)!important;
+  --agfo-ui-chip-bg:#fff!important;--agfo-ui-chip-text:var(--agfoui-text2)!important;--agfo-ui-dot:var(--agfoui-track)!important;--agfo-ui-eyebrow:var(--agfoui-text3)!important;--agfo-ui-heading:var(--agfoui-text)!important;--agfo-ui-text:var(--agfoui-text)!important;--agfo-ui-surface:#fff!important;--agfo-ui-muted:var(--agfoui-text3)!important;--agfo-ui-muted-strong:var(--agfoui-text2)!important;
+  --agfo-ui-font-body:var(--agfoui-font)!important;--agfo-ui-font-heading:var(--agfoui-font)!important;--agfo-ui-font-page:18px!important;--agfo-ui-font-xl:22px!important;--agfo-ui-font-section:14px!important;
+  --agfo-ui-radius-control:4px!important;--agfo-ui-radius-option:4px!important;--agfo-ui-radius-section:6px!important;--agfo-ui-radius-shell:6px!important;--agfo-ui-shadow-shell:none!important;
+  --agfo-ui-selected-bg:#fff!important;--agfo-ui-selected-border:var(--agfoui-text)!important;--agfo-ui-selected-text:var(--agfoui-text)!important;
+  --agfo-ui-status-ok-bg:#fff!important;--agfo-ui-status-ok-border:var(--agfoui-line)!important;--agfo-ui-status-ok-badge-bg:transparent!important;--agfo-ui-status-ok-badge-text:var(--agfoui-green)!important;
+  --agfo-ui-status-warn-bg:#fff!important;--agfo-ui-status-warn-border:var(--agfoui-line)!important;--agfo-ui-status-warn-badge-bg:transparent!important;--agfo-ui-status-warn-badge-text:var(--agfoui-amber)!important;
+  --agfo-ui-status-bad-bg:#fff!important;--agfo-ui-status-bad-border:var(--agfoui-line)!important;--agfo-ui-status-bad-badge-bg:transparent!important;--agfo-ui-status-bad-badge-text:var(--agfoui-red)!important;
+  --agfo-ui-status-pending-bg:#fff!important;--agfo-ui-status-pending-border:var(--agfoui-line)!important;--agfo-ui-status-pending-badge-bg:transparent!important;--agfo-ui-status-pending-badge-text:var(--agfoui-amber)!important;
+  --agfo-ui-status-neutral-bg:#fff!important;--agfo-ui-status-neutral-border:var(--agfoui-line)!important;--agfo-ui-status-neutral-badge-bg:transparent!important;--agfo-ui-status-neutral-badge-text:var(--agfoui-gray)!important;
+}
+/* uppercase micro headings become normal-case labels */
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap :is(h4,.agfo-label,.agfo-kicker,.agfo-dash2-kicker,span){text-transform:none!important;letter-spacing:0!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-wrap h4{color:var(--agfoui-text2)!important;font-size:12.5px!important;font-weight:600!important}
+html body.agfo-ui-v2.agfo-flow-admin :is(.agfo-duration-workspace,.agfo-calculation-card){background:#fff!important;border:1px solid var(--agfoui-line)!important;box-shadow:none!important;border-radius:var(--agfoui-radius)!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content :is(.agfo-form-card,.agfo-flow-full-card,.agfo-preoffer-summary){box-shadow:none!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-wrap table th{background:#fff!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content .agfo-quotation-heading-icon{background:transparent!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-sidebar a.selected{background:transparent!important;color:var(--agfoui-text)!important;font-weight:600;box-shadow:inset 2px 0 0 var(--agfoui-text)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-item-state{background:transparent!important;font-weight:600}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-item-state.no{color:var(--agfoui-amber)!important}
+html body.agfo-ui-v2.agfo-flow-admin .agfo-brs-field.is-answer{background:#fff!important;box-shadow:inset 3px 0 0 var(--agfoui-amber-dot)!important}
+html body.agfo-ui-v2.agfo-flow-admin #wpbody-content :is(.agfo-ui-shell,.agfo-form-card) :is(.agfo-ui-section,.agfo-job-assignment-modern-section,.agfo-form-card){border:0!important;border-top:1px solid var(--agfoui-line2)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}

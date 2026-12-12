@@ -1,0 +1,325 @@
+[
+  {
+    "version": "1.15.0",
+    "date": "2026-12-04",
+    "notes": "Canlı temalar; Menü Düzenle"
+  },
+  {
+    "version": "1.10.0",
+    "date": "2026-12-04",
+    "type": "MINOR",
+    "summary": "Ten themes (4 dark), Görünüm screen, sticky top bar fix."
+  },
+  {
+    "version": "1.9.2",
+    "date": "2026-11-10",
+    "type": "PATCH",
+    "summary": "Dictionary: Flow Satisfaction Survey screen (Flow 54.29.0; 2543 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.9.1",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Audit Log 1.7.0 (Data Quality, Audit History in the Personnel record, competence, audit type labels; 2448 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.9.0",
+    "date": "2026-11-09",
+    "type": "MINOR",
+    "summary": "Audit Log joins the interface language: agfo-flow-audit-log text domain and dictionary (Audit Log 1.6.0; 2362 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.9",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Intake Review scope picker (2.9.0; 2230 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.8",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Role column (Flow 54.25; 2227 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.7",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: My Jobs list filters (Flow 54.24; 2226 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.6",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Job-steps-only message (Flow 54.23; 2222 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.5",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: applications for job-scoped accounts (Flow 54.22; 2221 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.4",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Flow assignment record and rotation exception (2219 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.3",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Flow My Jobs screen (2212 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.2",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: job-role access messages and Audit Assignment independence / auditor rotation texts (Flow 54.18.0, 54.19.0; 2195 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.1",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Flow My Profile screen (personnel record, education, diploma, received trainings, standard authorizations) and auditor access messages (2184 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.8.0",
+    "date": "2026-11-09",
+    "type": "MINOR",
+    "summary": "Theme \"Taş\" (Konsol soft 5) added and set as default: stone canvas, stone top band, stone-brown accent, stone table headers, tinted status pills, bar step marks. \"Beyaz\" remains selectable from the admin bar (administrators). Dictionary: travel modes (2162 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/theme-tas.css (new)",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.7.2",
+    "date": "2026-11-09",
+    "type": "PATCH",
+    "summary": "Dictionary: Flow 54.14.0 New Application screen texts (2159 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.7.1",
+    "date": "2026-11-06",
+    "type": "PATCH",
+    "summary": "Dictionary: WordPress notice close button screen-reader text (\"Dismiss this notice.\") translated in Turkish mode (2156 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "languages/dictionary.php",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-11-06",
+    "type": "MINOR",
+    "summary": "Interface language complete (Dil Faz 2-5): application step screens, job step screens, Intake/CAPA/Invoice detail screens, Communication panel, notices, confirmations and messages (2155 pairs). Browser dictionary served from dictionary.php via admin-ajax; dictionary.js removed.",
+    "files": [
+      "agfo-ui.php",
+      "assets/js/i18n.js",
+      "languages/dictionary.php",
+      "languages/dictionary.js (removed)",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-11-06",
+    "type": "MINOR",
+    "summary": "Interface language per user (English default, Turkish option): shared dictionary, gettext + exact-match markup translation, EN | TR switch. Dil Faz 1: navigation, Options hub, workflow stages, list screens (636 pairs).",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/shell.css",
+      "assets/js/i18n.js",
+      "languages/dictionary.php",
+      "languages/dictionary.js",
+      "revision.txt",
+      "version-history.json",
+      "readme.txt"
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-11-05",
+    "type": "MINOR",
+    "summary": "Faz 6: public Neo application form adapter, scoped to the form, front end, only while Flow's switch is on.",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/adapters/neo.css",
+      "revision.txt",
+      "version-history.json"
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-11-05",
+    "type": "MINOR",
+    "summary": "Faz 5: Flow Communication and BRCGS Certificate admin adapters; certificate preview, templates and PDF untouched; certificate screens join the Flow shell under Audit.",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/shell.css",
+      "assets/css/adapters/communication.css",
+      "assets/css/adapters/certificate.css",
+      "revision.txt",
+      "version-history.json"
+    ]
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-11-05",
+    "type": "MINOR",
+    "summary": "Faz 4: Invoice Manager and Calendar adapters; document previews and printed templates untouched.",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/adapters/invoice.css",
+      "assets/css/adapters/calendar.css",
+      "revision.txt",
+      "version-history.json"
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-11-05",
+    "type": "MINOR",
+    "summary": "Faz 3: Intake Review and CAPA adapters; adapters picked by page slug inside AGFO UI.",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/adapters/intake-review.css",
+      "assets/css/adapters/capa.css",
+      "revision.txt",
+      "version-history.json"
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-11-05",
+    "type": "MINOR",
+    "summary": "Faz 2: Flow step screens use flat white workspaces, one-level cards and colored-text notes; Flow palette variables bridged to AGFO UI; token prefix --agfoui-.",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/tokens.css",
+      "assets/css/shell.css",
+      "assets/css/components.css",
+      "assets/css/adapters/flow.css",
+      "revision.txt",
+      "version-history.json"
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-11-05",
+    "type": "MAJOR",
+    "summary": "First release: self-hosted IBM Plex fonts, design tokens, shared components, top navigation shell, footer version line and per-plugin adapters (Flow filled, others reserved).",
+    "files": [
+      "agfo-ui.php",
+      "assets/css/fonts.css",
+      "assets/css/tokens.css",
+      "assets/css/components.css",
+      "assets/css/shell.css",
+      "assets/css/adapters/flow.css",
+      "assets/fonts/",
+      "readme.txt",
+      "revision.txt",
+      "version-history.json"
+    ]
+  }
+]

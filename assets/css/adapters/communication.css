@@ -1,0 +1,38 @@
+/* AGFO UI 1.4.0 — AGFO Flow Communication adapter (Faz 5).
+   Loaded on every AGFO UI screen: the "Sor / Bilgi İste" launcher and its side panel appear on all Flow screens. */
+
+/* floating launcher: neutral dark pill instead of bright blue */
+html body.agfo-ui-v2 .agfo-comm-launcher-floating{background:var(--agfoui-acc)!important;color:#fff!important;border:0!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(45,49,54,.18)!important;font-family:var(--agfoui-font)!important;font-weight:600!important;font-size:12.5px!important;padding:9px 14px!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-floating:hover{background:var(--agfoui-acc-d)!important}
+
+/* side panel */
+html body.agfo-ui-v2 .agfo-comm-launcher-panel{background:#fff!important;box-shadow:-1px 0 0 var(--agfoui-line),-12px 0 32px rgba(45,49,54,.10)!important;font-family:var(--agfoui-font)!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-panel *:not(.dashicons){font-family:var(--agfoui-font)!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-panel>header{background:#fff!important;border-bottom:1px solid var(--agfoui-line)!important;padding:14px 18px 10px!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-panel h2{font-size:16px!important;font-weight:600!important;color:var(--agfoui-text)!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-panel .agfo-comm-kicker{color:var(--agfoui-text3)!important;text-transform:none!important;letter-spacing:0!important;font-size:12px!important;font-weight:500!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-tabs{background:#fff!important;border-bottom:1px solid var(--agfoui-line)!important;padding:6px 14px 0!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-tabs button{color:var(--agfoui-text2)!important;font-weight:500!important;font-size:13px!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-tabs button.active{color:var(--agfoui-text)!important;border-color:var(--agfoui-text)!important;font-weight:600!important}
+html body.agfo-ui-v2 .agfo-comm-launcher-backdrop{background:rgba(45,49,54,.18)!important}
+html body.agfo-ui-v2 :is(.agfo-comm-context-box,.agfo-comm-field-picker,.agfo-comm-field-group,.agfo-comm-preview-row,.agfo-comm-history-row,.agfo-comm-request-form,.agfo-comm-recommended){background:#fff!important;border-color:var(--agfoui-line)!important;box-shadow:none!important;border-radius:var(--agfoui-radius)!important}
+html body.agfo-ui-v2 :is(.agfo-comm-field-group-body,.agfo-comm-field-row,.agfo-comm-context-result){background:#fff!important;border-color:var(--agfoui-line2)!important;box-shadow:none!important}
+html body.agfo-ui-v2 .agfo-comm-context-result:hover,html body.agfo-ui-v2 .agfo-comm-field-row:hover{background:var(--agfoui-hover)!important}
+html body.agfo-ui-v2 :is(.agfo-comm-segment,.agfo-comm-due-shortcuts) :is(button,label){background:#fff!important;border-color:var(--agfoui-line)!important;color:var(--agfoui-text2)!important;box-shadow:none!important;border-radius:var(--agfoui-radius-sm)!important}
+html body.agfo-ui-v2 :is(.agfo-comm-segment,.agfo-comm-due-shortcuts) :is(button.active,button[aria-pressed="true"],label:has(input:checked)){border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important;font-weight:600!important}
+html body.agfo-ui-v2 :is(.agfo-comm-safety-note,.agfo-comm-search-hint){background:#fff!important;border:0!important;border-left:3px solid var(--agfoui-blue-dot)!important;border-radius:0!important;color:var(--agfoui-blue)!important;padding:6px 0 6px 10px!important}
+html body.agfo-ui-v2 .agfo-comm-empty{background:transparent!important;border:0!important;color:var(--agfoui-text3)!important}
+
+/* Flow Communication admin pages */
+html body.agfo-ui-v2 #wpbody-content > .wrap{margin:0!important;padding:14px 20px 24px!important;max-width:none!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap > h1{color:var(--agfoui-text)!important;font-size:18px!important;font-weight:600!important;margin:0 0 12px!important;padding:0!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap :is(.agfo-comm-card,.card){background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:var(--agfoui-radius)!important;box-shadow:none!important;max-width:none!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap :is(.agfo-comm-card,.card) :is(h2,h3){color:var(--agfoui-text)!important;font-size:13.5px!important;font-weight:600!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat{border-color:var(--agfoui-line)!important;box-shadow:none!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat thead th{background:#fff!important;color:var(--agfoui-text3)!important;font-weight:500!important;font-size:12px!important}
+html body.agfo-ui-v2 #wpbody-content > .wrap table.widefat tbody td{background:#fff!important;border-bottom:1px solid var(--agfoui-line2)!important}
+html body.agfo-ui-v2 .agfo-comm-status{display:inline-flex!important;align-items:center;gap:6px;padding:0!important;border:0!important;background:transparent!important;color:var(--agfoui-gray)!important;font-size:12.5px!important;font-weight:600!important;text-transform:none!important}
+html body.agfo-ui-v2 .agfo-comm-status::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--agfoui-gray-dot)}
+html body.agfo-ui-v2 .agfo-comm-status.sent{color:var(--agfoui-green)!important} html body.agfo-ui-v2 .agfo-comm-status.sent::before{background:var(--agfoui-green-dot)}
+html body.agfo-ui-v2 .agfo-comm-status.failed{color:var(--agfoui-red)!important} html body.agfo-ui-v2 .agfo-comm-status.failed::before{background:var(--agfoui-red-dot)}
+html body.agfo-ui-v2 .agfo-comm-status.blocked{color:var(--agfoui-amber)!important} html body.agfo-ui-v2 .agfo-comm-status.blocked::before{background:var(--agfoui-amber-dot)}

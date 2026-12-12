@@ -1,0 +1,59 @@
+/* AGFO UI 1.5.0 — AGFO Application Form Neo adapter (Faz 6, public page).
+   Light layer: scoped to #agfo-afneo-application-form only, so the site theme (header, menu, page title) is untouched.
+   Loaded on the front end only while Flow's "Yeni arayüz" switch is on. Form logic, fields and validation are unchanged. */
+#agfo-afneo-application-form{
+  --agfoui-font:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --agfoui-text:#2d3136;--agfoui-text2:#555a61;--agfoui-text3:#666b72;--agfoui-line:#e8eaed;--agfoui-line2:#f1f2f4;--agfoui-track:#e3e5e8;
+  --agfoui-acc:#3f464e;--agfoui-acc-d:#2d3238;--agfoui-focus:#5b8fc7;
+  --agfoui-green:#2f7a55;--agfoui-green-dot:#4f9e78;--agfoui-red:#b0413e;--agfoui-red-dot:#d0605b;--agfoui-amber:#9a6516;--agfoui-blue:#3a6ea5;
+  --p:var(--agfoui-acc);--s:var(--agfoui-acc);--b:var(--agfoui-line);--muted:var(--agfoui-text3);
+  font-family:var(--agfoui-font)!important;color:var(--agfoui-text)!important;font-size:14px;
+}
+#agfo-afneo-application-form :is(div,p,span,label,strong,small,li,a,button,input,select,textarea,h2,h3,h4,th,td){font-family:var(--agfoui-font)!important;letter-spacing:0}
+#agfo-afneo-application-form :is(h2,h3,h4){color:var(--agfoui-text)!important;font-weight:600!important;text-transform:none!important}
+#agfo-afneo-application-form h2{font-size:22px!important}
+#agfo-afneo-application-form h3{font-size:16px!important}
+
+/* header and card: white, one thin line, no shadow */
+#agfo-afneo-application-form .agfo-afneo-app-head,#agfo-afneo-application-form .agfo-afneo-app-card{background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:8px!important;box-shadow:none!important}
+#agfo-afneo-application-form .agfo-afneo-app-note{color:var(--agfoui-text3)!important}
+#agfo-afneo-application-form .agfo-afneo-app-section{border-top-color:var(--agfoui-line2)!important}
+
+/* language switch */
+#agfo-afneo-application-form .agfo-afneo-app-lang button{background:#fff!important;border:1px solid var(--agfoui-line)!important;color:var(--agfoui-text2)!important;border-radius:6px!important;padding:6px 12px!important;font-weight:600!important;box-shadow:none!important}
+#agfo-afneo-application-form .agfo-afneo-app-lang button.active{border-color:var(--agfoui-text)!important;color:var(--agfoui-text)!important;background:#fff!important}
+
+/* fields */
+#agfo-afneo-application-form .agfo-afneo-app-field label{color:var(--agfoui-text2)!important;font-weight:500!important;font-size:12.5px!important}
+#agfo-afneo-application-form :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea){border:1px solid var(--agfoui-line)!important;border-radius:6px!important;background:#fff!important;color:var(--agfoui-text)!important;box-shadow:none!important}
+#agfo-afneo-application-form :is(input,select,textarea):focus{border-color:var(--agfoui-focus)!important;box-shadow:0 0 0 1px var(--agfoui-focus)!important;outline:0!important}
+
+/* buttons: dark neutral primary, outline secondary */
+#agfo-afneo-application-form :is(.agfo-afneo-app-btn,.agfo-afneo-ai-btn){background:var(--agfoui-acc)!important;background-image:none!important;border:1px solid var(--agfoui-acc)!important;color:#fff!important;border-radius:6px!important;font-weight:600!important;box-shadow:none!important}
+#agfo-afneo-application-form :is(.agfo-afneo-app-btn,.agfo-afneo-ai-btn):hover{background:var(--agfoui-acc-d)!important}
+#agfo-afneo-application-form .agfo-afneo-import-btn{background:#fff!important;background-image:none!important;border:1px solid var(--agfoui-line)!important;color:var(--agfoui-text)!important;border-radius:6px!important;font-weight:600!important;box-shadow:none!important}
+#agfo-afneo-application-form .agfo-afneo-import-btn:hover{border-color:var(--agfoui-text)!important}
+
+/* inner panels: no tinted fills */
+#agfo-afneo-application-form :is(.agfo-afneo-import-box,.agfo-afneo-standard-panel,.agfo-afneo-rules-box,.agfo-afneo-ifs-derived,.agfo-afneo-selected-standards,.agfo-afneo-wizard-panel){background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:8px!important;box-shadow:none!important}
+#agfo-afneo-application-form .agfo-afneo-wizard-note{color:var(--agfoui-text2)!important;font-weight:500!important}
+#agfo-afneo-application-form .agfo-afneo-check{background:#fff!important;border:1px solid var(--agfoui-line)!important;border-radius:6px!important;font-weight:500!important}
+#agfo-afneo-application-form .agfo-afneo-check:has(input:checked){border-color:var(--agfoui-text)!important}
+#agfo-afneo-application-form .agfo-afneo-chip{border-color:var(--agfoui-line)!important;color:var(--agfoui-text)!important;font-weight:600!important;border-radius:6px!important}
+
+/* IFS scope tables */
+#agfo-afneo-application-form .agfo-afneo-ifs-table{border-color:var(--agfoui-line)!important;border-radius:8px!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-table-title{background:#fff!important;color:var(--agfoui-text)!important;font-weight:600!important;border-bottom:1px solid var(--agfoui-line)!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-row{border-top-color:var(--agfoui-line2)!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-group{border-color:var(--agfoui-line)!important;border-radius:8px!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-group-head{background:#fff!important;border-bottom:1px solid var(--agfoui-line2)!important;font-weight:600!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-card{border-color:var(--agfoui-line)!important;border-radius:6px!important}
+#agfo-afneo-application-form .agfo-afneo-ifs-summary{background:#fff!important;border:0!important;border-left:3px solid var(--agfoui-green-dot)!important;border-radius:0!important;color:var(--agfoui-green)!important;font-weight:600!important}
+
+/* messages: colored text */
+#agfo-afneo-application-form .agfo-afneo-message{font-weight:600!important}
+#agfo-afneo-application-form .agfo-afneo-message.agfo-afneo-error,#agfo-afneo-application-form .agfo-afneo-field-error{color:var(--agfoui-red)!important}
+#agfo-afneo-application-form .agfo-afneo-message.agfo-afneo-success{color:var(--agfoui-green)!important}
+#agfo-afneo-application-form .agfo-afneo-required-error :is(input,select,textarea,.agfo-afneo-check){border-color:var(--agfoui-red-dot)!important;background:#fff!important}
+#agfo-afneo-application-form .agfo-afneo-success-screen{background:#fff!important;border:1px solid var(--agfoui-line)!important;border-top:3px solid var(--agfoui-green-dot)!important;border-radius:8px!important;color:var(--agfoui-text)!important}
+#agfo-afneo-application-form .agfo-afneo-success-screen p{color:var(--agfoui-text2)!important}
